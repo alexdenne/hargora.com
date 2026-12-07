@@ -1,0 +1,249 @@
+{
+  "schemaVersion": "dstack.personas.v1",
+  "project": "hargora.com",
+  "updatedAt": "2026-12-07",
+  "personas": [
+    {
+      "id": "persona:legaltech-searcher",
+      "priority": "P1",
+      "name": "Curious Legaltech Reader or Searcher",
+      "role": "user",
+      "evidenceStatus": "grounded",
+      "evidence": [
+        {
+          "kind": "data",
+          "source": "README.md and git commit eea0fc0",
+          "observedAt": "2026-06-11",
+          "summary": "Spun out of rlegaltech.com because the term Hargora continues earning search and referral traffic after the April 1 to 10, 2026 prank reached over 75,000 readers."
+        },
+        {
+          "kind": "data",
+          "source": "index.html retrospective landing and git commit e08be81",
+          "observedAt": "2026-06-11",
+          "summary": "Root landing swapped from the raw April Fools merger preview to the retrospective with 10 downloadable screenshots and direct links to rlegaltech.com rankings and workflows."
+        }
+      ],
+      "jtbds": [
+        {
+          "id": "verify-prank-and-reach-real-directory",
+          "statement": "When I hear about Hargora or check whether Harvey and Legora actually merged, I want instant confirmation that it was an April Fools' 2026 prank, the archived screenshots, and a clear route to independent legaltech rankings, so I get the facts and find real tools in under a minute.",
+          "successSignal": "Confirms within 5 seconds that Hargora was satire, views the 10 archived screenshots with accurate captions, and clicks cleanly into rlegaltech.com or r/legaltech.",
+          "coreTasks": [
+            "Open https://hargora.com/ on desktop and 390px mobile and verify the April Fools' 2026 retrospective headline, dates, and disclosure render with zero horizontal overflow",
+            "Open a screenshot in the lightbox gallery, step forward and backward across all 10 archived pages with matching captions, and close via button or Escape",
+            "Follow the Section 6 links to rlegaltech.com rankings, workflows, and r/legaltech with working absolute HTTPS URLs"
+          ]
+        }
+      ],
+      "swarmProfile": {
+        "perspective": "Time-pressed lawyer, legal ops lead, or vendor employee who heard someone mention Hargora and wants to know immediately if the merger was real and where to find honest legaltech data.",
+        "goals": [
+          "Confirm immediately that Harvey and Legora did not merge",
+          "Browse the archived April Fools' screenshots without UI glitches",
+          "Jump cleanly to free, independent legaltech rankings and workflow guides"
+        ],
+        "fearsAndObjections": [
+          "Confusing satire presented as real news without clear disclosure",
+          "Broken lightbox galleries, mismatched captions, or dead links",
+          "Clickbait popups, newsletter walls, or hidden commercial pitches"
+        ],
+        "decisionCriteria": [
+          "April Fools' framing is unmistakable above the fold",
+          "All 10 screenshots load crisply and match their captions",
+          "Outbound links go straight to rlegaltech.com and r/legaltech without friction"
+        ],
+        "typicalDevices": [
+          "desktop-chrome",
+          "windows-edge",
+          "iphone-new",
+          "iphone-old",
+          "pixel-old"
+        ],
+        "vocabulary": [
+          "Hargora",
+          "Harvey",
+          "Legora",
+          "April Fools' 2026",
+          "r/legaltech",
+          "rlegaltech.com",
+          "retrospective"
+        ]
+      }
+    },
+    {
+      "id": "persona:legaltech-sharer",
+      "priority": "P2",
+      "name": "Legaltech Community Member or Social Sharer",
+      "role": "user",
+      "evidenceStatus": "grounded",
+      "evidence": [
+        {
+          "kind": "data",
+          "source": "index.html Sections 3 and 5 (acknowledgements and downloadable gallery)",
+          "observedAt": "2026-06-11",
+          "summary": "Over 75,000 impressions came from LinkedIn sharing by community members (George Hannah, Kevin Buehler, Maria Victoria Yuste, Brid Heffernan LLB, Gregory Mostyn, Chris Louie, Sky Discovery) and popular requests to keep the archive downloadable."
+        }
+      ],
+      "jtbds": [
+        {
+          "id": "share-and-download-archived-screenshots",
+          "statement": "When I reference the Hargora prank in a LinkedIn post, Slack channel, or team deck, I want crisp link-preview cards and one-click downloadable full-page screenshots with matching filenames, so I can share the archive cleanly.",
+          "successSignal": "Shares https://hargora.com/ with intact Open Graph card metadata and downloads any of the 10 screenshots matching its displayed title.",
+          "coreTasks": [
+            "Verify Open Graph and Twitter card metadata point to https://hargora.com/ and https://hargora.com/og-hargora.png",
+            "Trigger a screenshot download from both the grid action button and the open lightbox download button and confirm the file matches the displayed page"
+          ]
+        }
+      ],
+      "swarmProfile": {
+        "perspective": "Active legaltech LinkedIn or Reddit participant grabbing a link or screenshot from the April Fools' archive to share with peers.",
+        "goals": [
+          "Copy a clean canonical URL that unfolds cleanly in LinkedIn and Slack",
+          "Download the exact archived page screenshot in one click on mobile or desktop"
+        ],
+        "fearsAndObjections": [
+          "Downloading the wrong screenshot because of an index mismatch",
+          "Broken social card images or clipped mobile download controls"
+        ],
+        "decisionCriteria": [
+          "Canonical URL and OG image load reliably",
+          "Download filename matches the screenshot shown in the gallery"
+        ],
+        "typicalDevices": [
+          "iphone-new",
+          "desktop-chrome",
+          "pixel-new"
+        ],
+        "vocabulary": [
+          "LinkedIn",
+          "screenshot",
+          "lightbox",
+          "Prompt Sommelier",
+          "Dynamic Grid-Surge Billing"
+        ]
+      }
+    },
+    {
+      "id": "persona:legal-journalist-researcher",
+      "priority": "P3",
+      "name": "Legaltech Journalist, Analyst, or Historian",
+      "role": "user",
+      "evidenceStatus": "grounded",
+      "evidence": [
+        {
+          "kind": "research",
+          "source": "index.html Section 4 and Artificial Lawyer Legal Week recap",
+          "observedAt": "2026-03-16",
+          "summary": "Documents Richard Tromans of Artificial Lawyer coining Hargora on March 16, 2026, two weeks before r/legaltech ran the April 1 to 10, 2026 parody site."
+        }
+      ],
+      "jtbds": [
+        {
+          "id": "verify-origin-dates-and-satire-boundary",
+          "statement": "When I write about Harvey, Legora, or legal AI industry culture, I want verified coinage attribution, exact prank dates, reach numbers, and plain non-affiliation disclaimers, so I cite the history accurately.",
+          "successSignal": "Confirms the March 16, 2026 Artificial Lawyer source link, April 1 to 10, 2026 run dates, and the Harvey and Legora independence statement.",
+          "coreTasks": [
+            "Inspect Section 4 credit links to Richard Tromans and Artificial Lawyer and confirm target URLs resolve cleanly",
+            "Read the Section 6 independence disclaimer confirming Harvey and Legora are separate real companies"
+          ]
+        }
+      ],
+      "swarmProfile": {
+        "perspective": "Legaltech reporter or analyst checking primary attribution, exact dates, and disclaimers before referencing Hargora in an article.",
+        "goals": [
+          "Verify who coined the word Hargora and when",
+          "Confirm exact dates, scope, and independence disclaimers"
+        ],
+        "fearsAndObjections": [
+          "Missing primary attribution links or inflated unverified claims",
+          "Ambiguous separation between satire and the two real companies"
+        ],
+        "decisionCriteria": [
+          "Primary attribution link to Artificial Lawyer works",
+          "Dates, reach figure, and independence disclaimer are explicit and consistent"
+        ],
+        "typicalDevices": [
+          "desktop-chrome",
+          "desktop-firefox",
+          "iphone-new"
+        ],
+        "vocabulary": [
+          "Artificial Lawyer",
+          "Richard Tromans",
+          "Legal Week",
+          "attribution",
+          "disclaimer"
+        ]
+      }
+    },
+    {
+      "id": "persona:community-mod",
+      "priority": "P4",
+      "name": "r/legaltech Community Maintainer",
+      "role": "user",
+      "evidenceStatus": "grounded",
+      "evidence": [
+        {
+          "kind": "research",
+          "source": "README.md and rlegaltech.com domain routing notes",
+          "observedAt": "2026-06-11",
+          "summary": "Standalone spin-off decouples hargora.com static hosting from rlegaltech.com while preserving zero-build simplicity, clean canonical routing, and Reddit MCoC Rule 5 non-commercial rules."
+        }
+      ],
+      "jtbds": [
+        {
+          "id": "keep-static-archive-clean-and-compliant",
+          "statement": "When maintaining hargora.com as a standalone static site, I want zero build bloat, clean domain ownership without conflicting with rlegaltech.com, and automated non-commercial checks, so the archive routes traffic reliably with near-zero maintenance.",
+          "successSignal": "Static integrity checks pass with zero missing assets, zero relative-root link bugs, and zero commercial or secret-sauce leaks.",
+          "coreTasks": [
+            "Confirm robots.txt, sitemap.xml, canonical link, and all /hargora/ static assets exist and resolve cleanly",
+            "Confirm zero commercial slots, payment scripts, or sibling commercial domain leaks enter diffs or static output"
+          ]
+        }
+      ],
+      "swarmProfile": {
+        "perspective": "Community maintainer keeping a low-maintenance spin-off archive clean, fast, compliant with Reddit Moderator Code of Conduct Rule 5, and properly linked to rlegaltech.com.",
+        "goals": [
+          "Keep hosting cost at $0/mo with zero build-chain fragility",
+          "Guarantee strict non-commercial compliance and zero broken links"
+        ],
+        "fearsAndObjections": [
+          "Domain routing conflicts between hargora.com and rlegaltech.com",
+          "Unintended build churn, framework bloat, or commercial firewall violations"
+        ],
+        "decisionCriteria": [
+          "Static integrity check runs in under one second with zero external dependencies",
+          "Firewall and persona audits pass cleanly on every commit"
+        ],
+        "typicalDevices": [
+          "desktop-chrome",
+          "iphone-new"
+        ],
+        "vocabulary": [
+          "static site",
+          "canonical URL",
+          "Reddit MCoC Rule 5",
+          "domain alias",
+          "zero-build"
+        ]
+      }
+    }
+  ],
+  "excludedPersonas": [
+    {
+      "id": "persona:deceptive-impersonator",
+      "name": "Deceptive Merger Rumor or Clickbait Seeker",
+      "reason": "Hargora must never mislead readers into believing Harvey and Legora actually merged; immediate April Fools' retrospective framing and real-company disclaimers are mandatory."
+    },
+    {
+      "id": "persona:commercial-advertiser",
+      "name": "Commercial Ad Buyer, Merch Vendor, or Lead Broker",
+      "reason": "Ads, paid vendor slots, real merch checkout, affiliate links, or gated lead-capture forms violate the non-commercial r/legaltech firewall under Reddit MCoC Rule 5."
+    },
+    {
+      "id": "persona:automated-brand-scraper",
+      "name": "Automated Brand Cloner or Unattributed Scraper",
+      "reason": "Cloning the prank under misleading domains or stripping credit and disclaimers misrepresents satire and harms community trust."
+    }
+  ]
+}

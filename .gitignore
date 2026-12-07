@@ -1,1 +1,4 @@
 .vercel
+.dstack/proofs/
+.dstack/local/
+.dstack/decision-log.jsonl
