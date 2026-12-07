@@ -1,0 +1,126 @@
+{
+  "schema": "dstack-config-v1",
+  "project": "hargora.com",
+  "archetype": "crusading-sage",
+  "commercialPosture": "non-commercial",
+  "repoWeight": "standard",
+  "baseBranch": "origin/main",
+  "commands": {
+    "lint": "",
+    "typecheck": "",
+    "test": "node -e 'const fs=require(\"fs\");for(const p of [\"vercel.json\",\".dstack/config.json\",\".dstack/personas.json\"])JSON.parse(fs.readFileSync(p,\"utf8\"));const html=fs.readFileSync(\"index.html\",\"utf8\");const refs=[...html.matchAll(/(?:src|href)=\"(\\/hargora\\/[^\"]+)\"/g)].map(m=>m[1]);if(refs.length<10)throw new Error(\"Expected at least 10 /hargora/ asset references\");for(const r of refs){if(!fs.existsSync(r.slice(1)))throw new Error(\"Missing asset: \"+r);}for(const p of [\"og-hargora.png\",\"robots.txt\",\"sitemap.xml\"]){if(!fs.existsSync(p))throw new Error(\"Missing root static file: \"+p);}'",
+    "scopedTest": "node -e 'const fs=require(\"fs\");for(const p of [\"vercel.json\",\".dstack/config.json\",\".dstack/personas.json\"])JSON.parse(fs.readFileSync(p,\"utf8\"));const html=fs.readFileSync(\"index.html\",\"utf8\");const refs=[...html.matchAll(/(?:src|href)=\"(\\/hargora\\/[^\"]+)\"/g)].map(m=>m[1]);if(refs.length<10)throw new Error(\"Expected at least 10 /hargora/ asset references\");for(const r of refs){if(!fs.existsSync(r.slice(1)))throw new Error(\"Missing asset: \"+r);}for(const p of [\"og-hargora.png\",\"robots.txt\",\"sitemap.xml\"]){if(!fs.existsSync(p))throw new Error(\"Missing root static file: \"+p);}'",
+    "build": ""
+  },
+  "architecturePaths": [
+    "vercel.json",
+    "robots.txt",
+    "sitemap.xml",
+    ".github/workflows/**"
+  ],
+  "budget": {
+    "monthlySpendGateUsd": 10,
+    "projectSearchQueryCap": 1000,
+    "councilQueriesPerAgent": 2
+  },
+  "riskComfort": {
+    "legalPosture": "balanced",
+    "autonomousMerge": true,
+    "autonomousDeploy": false,
+    "diskFreeFloorGb": 10.0,
+    "swapCeilingGb": 25.0
+  },
+  "protectedPaths": [
+    "vercel.json",
+    "robots.txt",
+    "sitemap.xml",
+    ".github/workflows/**"
+  ],
+  "firewall": {
+    "forbiddenDiffPatterns": [
+      "data-slot=[\"']com[m]ercial[\"']",
+      "stripe\\.c[o]m",
+      "js\\.st[r]ipe\\.com",
+      "simple[d]ocs\\.com",
+      "lawin[s]ider\\.com",
+      "jur[b]ench\\.com",
+      "\\bjur[b]ench\\b",
+      "BEGIN\\s+(?:RSA|EC|OPENSSH|PGP)\\s+PRIV[A]TE\\s+KEY",
+      "sk-[l]ive-[A-Za-z0-9]{16,}",
+      "gh[p]_[A-Za-z0-9]{30,}",
+      "AIz[a]Sy[0-9A-Za-z_-]{30,}",
+      "/Users/alex[d]enne/",
+      "/Volumes/2TB [B]ox/"
+    ],
+    "forbiddenBuiltOutputPatterns": [
+      "data-slot=[\"']com[m]ercial[\"']",
+      "stripe\\.c[o]m",
+      "js\\.st[r]ipe\\.com",
+      "simple[d]ocs\\.com",
+      "lawin[s]ider\\.com",
+      "\\bjur[b]ench\\b",
+      "google\\s+ads\\s+[a]pi",
+      "keyword\\s+plan[n]er",
+      "effective[V]olume",
+      "search[V]olume",
+      "crawl-[d]ata/",
+      "/Users/alex[d]enne/",
+      "/Volumes/2TB [B]ox/"
+    ]
+  },
+  "secretSauce": {
+    "forbiddenPatterns": [
+      {
+        "code": "SECRET_SAUCE_KEYWORD_API",
+        "pattern": "\\bgoogle\\s+a[d]s\\s+(?:api|keyword\\s+planner)\\b",
+        "flags": "i",
+        "label": "third-party keyword API disclosure"
+      },
+      {
+        "code": "SECRET_SAUCE_BRAND_SEARCH",
+        "pattern": "\\bbrand(?:ed)?\\s+search(?:es|ing)?\\b",
+        "flags": "i",
+        "label": "branded search disclosure"
+      },
+      {
+        "code": "SECRET_SAUCE_SEARCH_DEMAND_VOLUME",
+        "pattern": "\\bsearch\\s+(?:demand|volumes?)\\b",
+        "flags": "i",
+        "label": "search demand or volume disclosure"
+      },
+      {
+        "code": "SECRET_SAUCE_SERPER_SERP",
+        "pattern": "\\b(?:serper(?:\\.dev)?|serps?)\\b",
+        "flags": "i",
+        "label": "internal search provider disclosure"
+      },
+      {
+        "code": "SECRET_SAUCE_DEMAND_ACRONYMS",
+        "pattern": "\\b(?:EDV|EEV|EUV)\\b",
+        "flags": "u",
+        "label": "case-sensitive internal demand acronym"
+      }
+    ]
+  },
+  "personasFile": ".dstack/personas.json",
+  "requirePersonas": true,
+  "requireWorkPersona": true,
+  "requireOpusDesign": true,
+  "requireDesignJustification": true,
+  "requireRenderedHtmlProof": true,
+  "browserMatrix": {
+    "requiredOnVisualUi": true,
+    "minEngines": 2,
+    "requireMobileAndDesktop": true,
+    "requireTaskAssertions": true
+  },
+  "pragmaticCouncil": {
+    "enabledSpecialists": [
+      "market-problem",
+      "positioning-competitive",
+      "persona-jtbd",
+      "growth-launch",
+      "critic-arbiter"
+    ]
+  }
+}
